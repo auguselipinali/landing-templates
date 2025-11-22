@@ -1,0 +1,368 @@
+:root {
+  --color-primary: #2563eb;
+  --color-secondary: #0f172a;
+  --color-accent: #facc15;
+  --color-bg: #0b1120;
+  --color-text: #0f172a;
+  --color-text-soft: #6b7280;
+  --radius-lg: 1.25rem;
+  --shadow-soft: 0 20px 40px rgba(15, 23, 42, 0.18);
+  --max-width: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+}
+
+.page {
+  width: 100%;
+  max-width: var(--max-width);
+  padding: 32px 16px 48px;
+}
+
+/* HERO */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 32px;
+  padding: 32px 24px;
+  background: radial-gradient(circle at top left, rgba(37, 99, 235, 0.25), transparent),
+    radial-gradient(circle at bottom right, rgba(250, 204, 21, 0.12), transparent),
+    #020617;
+  border-radius: 24px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  margin-bottom: 40px;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  color: #e5e7eb;
+  background: rgba(15, 23, 42, 0.8);
+  width: fit-content;
+}
+
+.hero h1 {
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.hero-subtitle {
+  margin: 0;
+  font-size: 15px;
+  color: #cbd5f5;
+  max-width: 520px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.hero-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image img {
+  max-width: 100%;
+  border-radius: 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* SECCIONES GENERALES */
+
+.section {
+  padding: 32px 8px;
+}
+
+.section-alt {
+  background: rgba(15, 23, 42, 0.7);
+  border-radius: 24px;
+  padding-inline: 24px;
+  border: 1px solid rgba(51, 65, 85, 0.8);
+}
+
+.section-header {
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  font-size: 22px;
+  margin: 0 0 4px;
+}
+
+.section-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+/* GRID */
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* CARDS */
+
+.card {
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 18px;
+  padding: 16px 18px;
+  border: 1px solid rgba(55, 65, 81, 0.9);
+}
+
+.card-outline {
+  background: transparent;
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+/* TESTIMONIOS */
+
+.testimonials {
+  display: grid;
+  gap: 14px;
+}
+
+.testimonio {
+  margin: 0;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+}
+
+.testimonio blockquote {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+.testimonio figcaption {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* FAQ */
+
+.faq-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.faq-item {
+  border-radius: 14px;
+  border: 1px solid rgba(75, 85, 99, 0.9);
+  padding: 8px 14px;
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.faq-item summary {
+  cursor: pointer;
+  list-style: none;
+  font-size: 14px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item p {
+  margin: 6px 0 4px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* CTA FINAL */
+
+.cta-final {
+  text-align: center;
+  padding-block: 40px 24px;
+}
+
+.cta-final h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.cta-final p {
+  margin: 0 0 18px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+/* BOTONES */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #f9fafb;
+  box-shadow: 0 16px 30px rgba(37, 99, 235, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 24px 40px rgba(37, 99, 235, 0.5);
+}
+
+/* FOOTER */
+
+.footer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(51, 65, 85, 0.9);
+  font-size: 12px;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .page {
+    padding-inline: 12px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 20px 16px;
+  }
+
+  .section-alt {
+    padding-inline: 16px;
+  }
+}
+
+/* === ESTILOS EXTRA DEL PORTFOLIO === */
+
+.section-subtitle {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+/* GRID de proyectos en portfolio */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+/* Chips / tags */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 8px;
+}
+
+.chip {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  color: #cbd5f5;
+}
+
+/* Acciones en cada card de proyecto */
+.project-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* Botón “claro” reutilizable */
+.btn-light {
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  box-shadow: none;
+}
+
+.btn-light:hover {
+  background: rgba(30, 64, 175, 0.5);
+}
+
+/* Botón secundario (ej. Ver GitHub) */
+.btn-secondary {
+  background: transparent;
+  color: #e5e7eb;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  box-shadow: none;
+}
+
+.btn-secondary:hover {
+  background: rgba(30, 64, 175, 0.4);
+}
+
+/* Contacto en portfolio */
+.contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
