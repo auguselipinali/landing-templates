@@ -366,3 +366,35 @@ body {
   gap: 10px;
   align-items: center;
 }
+
+/* styles.css o similar */
+
+.booking-section {
+  padding: 4rem 1.5rem;
+  background-color: #f9fafb;
+}
+
+.booking-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.booking-title {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.booking-subtitle {
+  max-width: 640px;
+  margin: 0 auto 2rem auto;
+  text-align: center;
+  color: #4b5563;
+}
+
+.booking-form-wrapper {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}

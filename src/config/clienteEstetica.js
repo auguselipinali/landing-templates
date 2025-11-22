@@ -3,7 +3,7 @@ export const landingConfigEstetica = {
   primaryColor: '#A855F7',       // Violeta
   secondaryColor: '#020617',     // Fondo oscuro
   accentColor: '#F97316',        // Detalle cálido
-  whatsappNumber: '5491122334455', // Cambiá por el número real
+  whatsappNumber: '2644170265', // Cambiá por el número real
 
   hero: {
     title: 'Cuidá tu piel y tu cuerpo con tratamientos profesionales',

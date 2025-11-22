@@ -3,7 +3,7 @@ export const landingConfigMolinero = {
   primaryColor: '#0EA5E9',       // Celeste
   secondaryColor: '#020617',     // Fondo oscuro
   accentColor: '#F97316',        // Detalle cálido
-  whatsappNumber: '5491122334455', // Cambiá por el número real
+  whatsappNumber: '2644170265', // Cambiá por el número real
 
   hero: {
     title: 'Tu distribuidora mayorista de peluquería y cosméticos de confianza',

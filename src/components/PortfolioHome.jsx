@@ -159,21 +159,21 @@ export default function PortfolioHome() {
               <span className="chip">MongoDB</span>
             </div>
             <div className="project-card-actions">
-              <a
-                href={`${GITHUB_BASE}/trabajo-final-backend`}
+{/*               <a
+                href={`${GITHUB_BASE}/trabajo-final`}
                 target="_blank"
                 rel="noreferrer"
                 className="btn btn-light"
               >
                 Ver código backend
-              </a>
+              </a> */}
               <a
-                href={`${GITHUB_BASE}/trabajo-final-frontend`}
+                href={`${GITHUB_BASE}/trabajo-final`}
                 target="_blank"
                 rel="noreferrer"
                 className="btn btn-light"
               >
-                Ver código frontend
+                Ver código full stack
               </a>
             </div>
           </article>

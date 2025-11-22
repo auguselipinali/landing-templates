@@ -1,10 +1,9 @@
-// src/config/clienteGimnasio.js
 export const landingConfigGimnasio = {
   businessName: 'Gimnasio Fuerza & Energía',
   primaryColor: '#22C55E',       // Verde
   secondaryColor: '#020617',     // Fondo oscuro
   accentColor: '#F97316',        // Naranja detalle
-  whatsappNumber: '5491122334455', // Cambiá por el número real
+  whatsappNumber: '2644170265', // Cambiá por el número real
 
   hero: {
     title: 'Entrená mejor, no más tiempo',

@@ -4,7 +4,7 @@ export const landingConfigPeluqueria = {
   primaryColor: '#EC4899',      // Rosa fuerte
   secondaryColor: '#0F172A',    // Fondo oscuro
   accentColor: '#FACC15',       // Amarillo
-  whatsappNumber: '5491122334455', // Cambiá por el número real
+  whatsappNumber: '2644170265', // Cambiá por el número real
 
   hero: {
     title: 'Dale a tu pelo el cuidado que se merece',
